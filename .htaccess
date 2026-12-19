@@ -1,5 +1,5 @@
-# Block direct access to sensitive files
-<FilesMatch "^(\.env.*|.*\.sql|README\.md)$">
+# Block direct access to environment and SQL files
+<FilesMatch "^(\.env.*|.*\.sql)$">
     Require all denied
 </FilesMatch>
 Options -Indexes
